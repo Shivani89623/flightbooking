@@ -1,0 +1,413 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@0,100..900;1,100..900&display=swap" );
+
+
+:root{
+    --primary-color:#3d5cb8;
+    --primary-color-dark:#334c99;
+    --text-dark:#0f172a;
+    --text-light:#64747b;
+    --extra-light:#f1f5f9;
+    --white:#ffffff;
+    --max-width:1200px;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.section__container{
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 5rem 1rem;
+}
+.section__header{
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 3rem;
+    color: var(--text-dark);
+}
+.btn{
+
+    padding: .75rem 2rem;
+    outline: none;
+    border: none;
+    font-size: 1rem ;
+    font-weight: 500;
+    color: var(--white);
+    background-color: var(--primary-color);
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover{
+    background-color: var(--primary-color-dark);
+}
+
+a{
+
+    text-decoration: none;
+}
+img{
+
+    width: 100%;
+    display: flex;
+    border-radius:40rem ;
+}
+body{
+
+    font-family:"Poppins",sans-serif
+}
+nav{
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.nav__logo{
+
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+.nav__links{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.nav__links link a{
+    font-weight: 500;
+    color: var(--text-dark);
+    transition: 0.3s;
+}
+.nav__links link a:hover{
+    color: var(--text-dark);
+}
+.header__container .section__header{
+    text-align: center;
+    font-size: 3rem;
+    line-height: 4rem;
+    
+    
+}
+.booking__container{
+
+    border-radius:2rem ;
+    border: 1px solid var(--extra-light);
+    box-shadow: 5px 5px 30px rgba(0,0,0,0.1);
+}
+.booking__nav{
+
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    background-color: var(--extra-light);
+    border-radius: 5px;
+
+}
+.booking__nav span{
+
+    flex: 1;
+    padding: 1rem 2rem;
+    font-weight: 500;
+    color: var(--text-light);
+    text-align: center;
+border-radius:5px ;
+cursor: pointer;
+}
+.booking__nav span:nth-child(2){
+    color: var(--white);
+    background-color: var(--primary-color);
+}
+.booking__container form{
+
+    margin-top: 4rem;
+    display: grid;
+    grid-template-columns: repeat(4,1fr) auto;
+    gap: 1rem;
+}
+.booking__container .input__content{
+    width: 100%;
+}
+.booking__container .form__group{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.booking__container .form__group span{
+    padding: 10px;
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    background-color: var(--extra-light);
+    border-radius: 1rem;
+}
+.booking__container .input__group{
+    width: 100%;
+    position: relative;
+}
+.booking__container label{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-dark);
+    pointer-events: none;
+    transition:0.3s;
+}
+.booking__container input{
+    width: 100%;
+    padding: 10px 0;
+    font-size: 1rem;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid var(--primary-color);
+    color: var(--text-dark);
+}
+.booking__container input:focus~label{
+
+    font-size: 0.8rem;
+    top: 0;
+}
+.booking__container .form__group p{
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+.booking__container .btn{
+    padding: 1rem;
+    font-size: 1.5rem;
+}
+
+    /* ---------------- HERO ---------------- */
+    .hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  z-index: 1;
+}
+
+.animated-btn {
+  padding: 12px 28px;
+  font-size: 1.1em;
+  background: #ffffff;
+  color: #007bff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.animated-btn:hover {
+  background-color: #e6e6e6;
+  transform: scale(1.05);
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+    .hero {
+      background: url('./images/pexels-freestockpro-1003864.jpg') center/cover no-repeat;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3.5em;
+      margin-bottom: 15px;
+      color: black;
+    }
+
+    .hero p {
+      font-size: 1.7em;
+      margin-bottom: 25px;
+      color: black;
+    }
+
+    .hero button {
+      padding: 12px 30px;
+      font-size: 1em;
+      background: #ffd700;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #ffc107;
+    }
+
+    /* ---------------- FEATURES ---------------- */
+    .features {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .feature-boxes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .box {
+      background: white;
+      padding: 25px;
+      width: 250px;
+      border-radius: 15px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    }
+
+    .box h3 {
+      margin: 10px 0;
+    }
+
+    /* ---------------- DESTINATIONS ---------------- */
+    .destinations {
+      padding: 60px 20px;
+      background: #e3f2fd;
+      text-align: center;
+    }
+
+    .destinations h2 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    .destination-cards {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 250px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+    }
+
+    .card h4 {
+      padding: 10px;
+    }
+.card {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card::after {
+  content: attr(data-info);
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 5px 10px;
+  font-size: 0.9em;
+  border-radius: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.card:hover::after {
+  opacity: 1;
+}
+
+    /* ---------------- CALL TO ACTION ---------------- */
+    .cta {
+      padding: 60px 20px;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      text-align: center;
+      color: white;
+    }
+
+    .cta h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+    }
+
+    .cta button {
+      background: white;
+      color: #007bff;
+      padding: 12px 25px;
+      font-size: 1em;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .cta button:hover {
+      background: #ffeb3b;
+      color: black;
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    footer {
+      background: #0d47a1;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    footer p {
+      margin-top: 10px;
+    }
+
+    @media(max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+
+      .feature-boxes, .destination-cards {
+        flex-direction: column;
+        align-items: center;
+      }
+    }

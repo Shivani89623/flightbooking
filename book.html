@@ -1,0 +1,48 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./book.css">
+  <title>Flight Booking</title>
+
+</head>
+<body>
+
+<h2>Flight ✈️ Booking Form</h2>
+
+<form id="bookingForm">
+  Name: <input type="text" id="name" required><br>
+  Source: <input type="text" id="source" required><br>
+  Destination: <input type="text" id="destination" required><br>
+  Date: <input type="date" id="date" required><br>
+  Price: <input type="number" id="price" required><br>
+  <input type="hidden" id="editIndex" value="">
+  <button type="submit">Book Flight</button>
+</form>
+
+<h3>📋 Bookings</h3>
+<table id="bookingTable">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Name</th>
+      <th>Source</th>
+      <th>Destination</th>
+      <th>Date</th>
+      <th>Price</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="booking.js"></script>
+
+
+</body>
+</html>
+
+</body>
+</html>
