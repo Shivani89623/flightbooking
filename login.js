@@ -35,21 +35,32 @@
         passbox.style.color = "red";
         return false;
     }
+let storedData = JSON.parse(localStorage.getItem("signupData"));
 
-
-    let Data = {
+    if (!storedData) {
+        alert("No user found. Please sign up first.");
+        location.href="sign.html";
+        return false;
+    }
     
-        email: loginemail,
-        
-        password: loginpassword
-    };
 
-    localStorage.getItem("loginData", JSON.stringify(Data));
-    alert("login Successful! Redirecting to home...");
+    if (storedData.email === loginemail && storedData.password === loginpassword) {
+          localStorage.setItem("isLoggedIn", "true");
+  localStorage.setItem("username", storedData.name);  //  Store name for greeting
+        alert("Login Successful! Redirecting to home...");
+        window.location.href = "book.html";
+    } else {
+        alert("Invalid email or password");
+    }
 
-localStorage.setItem("isLoggedIn",true);
-    location.href = "index.html";
     return false;
-
 }
+
+
+
+
  
+
+
+
+  

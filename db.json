@@ -1,0 +1,214 @@
+{
+  "bookings": [
+    {
+      "id": "94b0",
+      "From": "indore",
+      "To": "rajasthan",
+      "Date": "2025-08-26",
+      "FlightClass": "business",
+      "Passengers": 8,
+      "Total": 80000
+    },
+    {
+      "id": "2b96",
+      "From": "bhopal",
+      "To": "mumbai",
+      "Date": "2025-08-07",
+      "FlightClass": "business",
+      "Passengers": 3,
+      "Total": 30000
+    },
+    {
+      "id": "6365",
+      "From": "bhopal",
+      "To": "london",
+      "Date": "2025-08-31",
+      "FlightClass": "first",
+      "Passengers": 2,
+      "Total": 40000
+    },
+    {
+      "id": "ce7d",
+      "From": "luknow",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "business",
+      "Passengers": 1,
+      "Total": 10000
+    },
+    {
+      "id": "90b1",
+      "From": "luknow",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "309a",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 2,
+      "Total": 10000
+    },
+    {
+      "id": "7300",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 2,
+      "Total": 10000
+    },
+    {
+      "id": "aff4",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "3669",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "05d6",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "9b6a",
+      "From": "keral",
+      "To": "rajasthan",
+      "Date": "2025-08-09",
+      "FlightClass": "business",
+      "Passengers": 4,
+      "Total": 40000
+    },
+    {
+      "id": "dbab",
+      "From": "bhopal",
+      "To": "jaipur",
+      "Date": "2025-08-09",
+      "FlightClass": "first",
+      "Passengers": 3,
+      "Total": 60000
+    },
+    {
+      "id": "6b16",
+      "From": "bhopal",
+      "To": "jaipur",
+      "Date": "2025-08-10",
+      "FlightClass": "business",
+      "Passengers": 4,
+      "Total": 40000
+    },
+    {
+      "id": "3c96",
+      "From": "bhopal",
+      "To": "jaipur",
+      "Date": "2025-08-10",
+      "FlightClass": "economy",
+      "Passengers": 16,
+      "Total": 80000
+    },
+    {
+      "id": "0eef",
+      "From": "bhopal",
+      "To": "jaipur",
+      "Date": "2025-08-10",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "7236",
+      "From": "indore",
+      "To": "jaipur",
+      "Date": "2025-08-10",
+      "FlightClass": "first",
+      "Passengers": 9,
+      "Total": 180000
+    },
+    {
+      "id": "8a5c",
+      "From": "indore",
+      "To": "jaipur",
+      "Date": "2025-08-10",
+      "FlightClass": "economy",
+      "Passengers": 1,
+      "Total": 5000
+    },
+    {
+      "id": "09f4",
+      "from": "indore",
+      "to": "rajasthan",
+      "date": "2025-07-19",
+      "flightClass": "economy",
+      "passengers": "5"
+    },
+    {
+      "from": "indore",
+      "to": "rajasthan",
+      "date": "2025-07-06",
+      "flightClass": "economy",
+      "passengers": "5",
+      "total": "25000",
+      "id": "fdf8"
+    },
+    {
+      "id": "42a6",
+      "from": "indore",
+      "to": "rajasthan",
+      "date": "2025-07-19",
+      "flightClass": "business",
+      "passengers": "4"
+    },
+    {
+      "id": "b1b9",
+      "from": "indore",
+      "to": "rajasthan",
+      "date": "2025-07-19",
+      "flightClass": "economy",
+      "passengers": "4"
+    },
+    {
+      "id": "b252",
+      "from": "indore",
+      "to": "rajasthan",
+      "date": "2025-07-19",
+      "flightClass": "economy",
+      "passengers": "4"
+    },
+    {
+      "id": "21f5",
+      "from": "bhopal",
+      "to": "rajasthan",
+      "date": "2025-07-19",
+      "flightClass": "economy",
+      "passengers": "5"
+    },
+    {
+      "id": "4155",
+      "from": "bhopal",
+      "to": "jaipur",
+      "date": "2025-07-31",
+      "flightClass": "economy",
+      "passengers": "5"
+    }
+  ]
+}

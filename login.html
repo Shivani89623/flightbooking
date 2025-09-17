@@ -10,20 +10,23 @@
 
 body {
       font-family: Arial, sans-serif;
-      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      /* background: linear-gradient(to right, #74ebd5, #ACB6E5); */
+      background: url('./—Pngtree—airplane\ airplane\ cloud\ business\ cloud_1481135.jpg');
       display: flex;
       justify-content: center;
       align-items: center;
       height: 100vh;
+      padding: 0;
       margin: 0;
+      
     }
 
     .container {
-      background-color: white;
+      background:none;
       padding: 30px;
       border-radius: 10px;
       box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-      width: 300px;
+      width: 350px;
     }
 
     input, button {
@@ -32,9 +35,11 @@ body {
       margin: 8px 0;
       border: 1px solid #ccc;
       border-radius: 5px;
+      
     }
 
     button {
+      width: 350px;
       background-color: #28a745;
       color: white;
       border: none;
@@ -69,7 +74,7 @@ body {
 
 Enter Email <input type="email" id="loginemail"><br><br>
 Enter password <input type="password" id="loginpassword"><br><br>
-<button type="submit">Login</button>
+<button type="submit" id="loginbtn">Login</button>
 
 </body>
 <script src="./login.js"></script>

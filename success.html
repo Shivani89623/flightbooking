@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Booking Success</title>
+   <link rel="stylesheet" href="./display.css">
+
+</head>
+<body>
+  <h2>✅ Booking Confirmed</h2>
+  <div id="container">
+    <label>From:</label> <input id="from"><br>
+    <label>To:</label> <input id="to"><br>
+    <label>Date:</label> <input type="date" id="date"><br>
+    <label>Class:</label>
+    <select id="flightClass">
+      <option value="economy">Economy</option>
+      <option value="business">Business</option>
+      <option value="first">First</option>
+    </select><br>
+    <label>Passengers:</label> <input type="number" id="passengers"><br>
+    <label>Total Price:</label> ₹<input type="text" id="total"><br><br>
+
+    <button onclick="updateBooking()" >💾 Update</button>
+    <button onclick="deleteBooking()">🗑️ Delete</button>
+    <button onclick="window.location.href='booking.html'">↩️ Back</button>
+  </div>
+<script src="./success.js"></script>
+</body>
+</html>

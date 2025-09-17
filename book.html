@@ -1,48 +1,28 @@
 
-    <!DOCTYPE html>
+<!-- booking.html -->
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Book Flight</title>
   <link rel="stylesheet" href="./book.css">
-  <title>Flight Booking</title>
-
 </head>
 <body>
+  <h2>✈️ Book Your Flight</h2>
+  <form id="bookingForm">
+    <input type="text" id="from" placeholder="From" required><br>
+    <input type="text" id="to" placeholder="To" required><br>
+    <input type="date" id="date" required><br>
+    <select id="flightClass">
+      <option value="economy">Economy</option>
+      <option value="business">Business</option>
+      <option value="first">First</option>
+    </select><br>
+    <input type="number" id="passengers" placeholder="Passengers" min="1" required><br>
+    <button type="submit">Book Now</button>
+  </form>
 
-<h2>Flight ✈️ Booking Form</h2>
-
-<form id="bookingForm">
-  Name: <input type="text" id="name" required><br>
-  Source: <input type="text" id="source" required><br>
-  Destination: <input type="text" id="destination" required><br>
-  Date: <input type="date" id="date" required><br>
-  Price: <input type="number" id="price" required><br>
-  <input type="hidden" id="editIndex" value="">
-  <button type="submit">Book Flight</button>
-</form>
-
-<h3>📋 Bookings</h3>
-<table id="bookingTable">
-  <thead>
-    <tr>
-      <th>#</th>
-      <th>Name</th>
-      <th>Source</th>
-      <th>Destination</th>
-      <th>Date</th>
-      <th>Price</th>
-      <th>Actions</th>
-    </tr>
-  </thead>
-  <tbody></tbody>
-</table>
-
-<script src="booking.js"></script>
-
-
-</body>
-</html>
-
+  <script src="./booking.js">
+  </script>
 </body>
 </html>

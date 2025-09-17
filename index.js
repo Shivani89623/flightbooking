@@ -2,7 +2,7 @@
 let sett=()=>{
 let Name = document.querySelector("#signname").value
 let Email= document.querySelector("#signemail").value
-let Number = document.querySelector("#signnumber").value
+let usernumber = document.querySelector("#signnumber").value
 let Pass = document.querySelector("#signpass").value
 let Cpass = document.querySelector("#signcpass").value
 
@@ -19,16 +19,16 @@ let Cpass = document.querySelector("#signcpass").value
         return false;
     }
 
-    if (Number == "") {
+    if (usernumber == "") {
         numbox.placeholder = "Please enter number!";
         numbox.style.border = "1px solid red";
         return false;
-    } else if (isNaN(Number)) {
+    } else if (isNaN(usernumber)) {
         numbox.placeholder = "Enter only number!";
         numbox.style.border = "1px solid red";
         numbox.style.color = "red";
         return false;
-    } else if (Number.length != 10) {
+    } else if (usernumber.length != 10) {
         numbox.placeholder = "Please enter 10-digit number!";
         numbox.style.border = "1px solid red";
         numbox.style.color = "red";
@@ -74,21 +74,23 @@ let Cpass = document.querySelector("#signcpass").value
         cpassbox.style.border = "1px solid red";
         cpassbox.style.color = "red";
         return false;
+       
     }
-//return true;
+ //return true;
 
 
+    let Data = {
+        name: Name,
+        email: Email,
+        number: usernumber,
+        password:Pass
+    };
 
-    localStorage.setItem("name",Name)
-    localStorage.setItem("email",Email)
-    localStorage.setItem("number",Number)
-    localStorage.setItem("password",Pass)
-
+    localStorage.setItem("signupData", JSON.stringify(Data));
     alert("Signup Successful! Redirecting to login...");
-
-
     location.href = "login.html";
     return false;
+
 }
 
 
